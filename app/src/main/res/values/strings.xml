@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Mi Auto Clicker</string>
+    <string name="service_desc">Usa el servicio de accesibilidad solo para realizar toques automáticos en el punto que elijas. No lee ni recopila datos de pantalla.</string>
+</resources>
